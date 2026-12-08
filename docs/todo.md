@@ -50,6 +50,8 @@
 - [x] sitemap.xml / robots.txt — 2026-08-28 `app/sitemap.ts`·`app/robots.ts` 로 생성.
 
 ## P4
+- [x] sh-auto-trader(v0.1.15) 카드 추가 — 2026-12-08 완료(featured, 비공개 저장소 `privateRepo: true`, 웹 대시보드·FastAPI·CLI·전진 분석 장부 시각화 캡처 10장, 매트릭스 19열 반영).
+- [ ] sh-auto-trader 추후 갱신 시점 — M3(24시간 실시간 모의투자 `PaperBrokerAdapter`)·M4(`sh-design-system` 기반 웹 대시보드 4대 화면: Overview·RL Lab·Orders & Risk Ledger·System & Storage)가 완성되거나 새 벤치 세대(v4·일일 1% 손실 예산 루프)가 정착되면 대시보드 실화면 캡처 보강 및 상세·매트릭스 수치 갱신.
 - [x] murim-idle(무림 방치록) v0.5.6 갱신 및 취미 복원 배경 반영 — 2026-11-26 완료(스크린샷 47장, 차등 업데이터·Spine 알파 보정·핫패스 최적화·개편 `/admin` 반영, 서비스 종료된 '요괴사냥꾼 키우기' 개인 취미 복원작 안내 및 설치본 비공개 유지).
 - [ ] sh-video-editor 갱신 시점 — 개발 중(v0.1.10). 새 설치 파일이 나오면 그 레포 릴리스(`gh release create v<ver> … --repo coolmarvel/sh-video-editor`, 사용자 지시가 있을 때)와 `projectDetails.ts` 링크·글의 버전·테스트 수치 갱신.
       웹 버전을 공개 배포하면 `demo`·"접속" 링크 추가. 스크린샷은 session-log 2026-10-16 절차(WSLg + `_electron`, 새 user-data-dir). 0.1.10 결함 목록도 같은 항목에 있음.

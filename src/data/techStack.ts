@@ -108,6 +108,7 @@ export const techGroups: TechGroup[] = [
       { name: "Harness Engineering", icon: null },
       { name: "oh-my-design", icon: null },
       { name: "ONNX Runtime (온디바이스 AI)", icon: null },
+      { name: "PyTorch · Stable-Baselines3 (강화학습)", icon: null },
     ],
   },
 ];

@@ -2,6 +2,20 @@
 
 > 최신 세션이 맨 위. 각 블록은 "무엇을 했나 / 어떤 결정을 했나 / 다음에 뭘 하면 되나"를 담는다.
 
+## 2026-12-08 — sh-auto-trader(v0.1.15) 개인 프로젝트 추가 및 웹 대시보드·CLI·전진 분석 장부 캡처 10장 반영
+
+**발단**: 사용자 — "지금 sh-auto-trader를 하고 있는데, 이것도 개인 프로젝트에 넣고 싶어. 저장소는 일단 비공개로 하면서 뭐 캡처를 뜰 수 있는 게 있나? 너가 내용을 잘 정리해서 커밋이랑 푸시까지 진행해주면 좋겠어"
+
+**한 일**
+- **`~/sh-auto-trader` 읽기 전용 조사 및 캡처 10장 구성(`public/images/projects/sh-auto-trader/01~10.jpg`)**:
+  - `sh-auto-trader` 작업 트리를 읽기 전용으로만 접근해 현재 진행 상태(v0.1.15, 비공개 저장소 `isPrivate: true`, Python 41파일·테스트 128건·도메인 계약 `DOMAIN-001`~`015` 및 수용 사례 `CASE-001`~`056`·Parquet 43개 파일 177.3MB·전진 분석 v1~v3 누적 317회 판정 및 47개 탐색 손잡이)를 파악.
+  - 스크래치 사본에서 실제 `frontend/src/App.tsx`(React 19 + `sh-design-system` 토큰 + Toss 자산 위계)를 빌드해 헤드리스 Chromium(2x DPR)으로 ① 기본 상태(`모의투자 대기 · Spot Only`)와 ② `긴급 정지(Kill Switch)` 발동 상태를 촬영하고, ③ FastAPI 제어 서버 `/api/health` 및 단일 포트 정적 마운트 OpenAPI 화면, ④ 다중 거래소·거시 데이터(`fetch`·`fetch-fx`·`validate`, 업비트 BTC 5분봉 93.7만 행 포함) 무결성 검증 출력, ⑤ 단일 실험 Train/Val/Test 백테스트·다중 시나리오 평가 및 Test 2회차 조회 거부 가드(`DOMAIN-004`·`013`), ⑥ 전진 분석 v3 6개년(2021~2026) 챔피언(`v2-champion` → `g1.envs=16` 및 새 시드 13~18 독립 재검증 `+2.36`, 최악 `-3.83%`) 리포트, ⑦ 2레인 무인 자동 탐색기(`walk-forward-queue --explore`, 조기 탈락 `stopped_early` 및 2단계 근소 패배 자동 조합) 실행 로그, ⑧ 크로스플랫폼 통합 검증(`scripts/verify.py`, 128건 테스트·Ruff·토큰 위생 검사) 화면, ⑨·⑩ 실제 전진 분석 장부(`champion.json`·`fold_summary.json`·`eval_history`·`search_space.json`) 집계 시각화 리포트 2종까지 총 10장을 1600px JPEG로 최적화 반영.
+- **콘텐츠 SSOT 갱신**:
+  - `src/data/projects.ts`: `sh-auto-trader` 카드 최상단 추가(`featured: true`, `domain: "AI"`, `platforms: "Windows · 웹 대시보드"`, `period: "2026.12 ~"`).
+  - `src/data/projectDetails.ts`: `sh-auto-trader` 상세 항목 추가(`privateRepo: true`, 비공개 개발 및 실계좌 주문 잠금 안내). 배경 3문단·아키텍처 7항목·해결한 문제 5건(보상 v1 항상 현금 수렴 → 비대칭 종료 보상 v3, 단일 구간 과적합 및 미래 누수 → Train 전용 정규화·Test 1회 가드·6년 전진 분석, 시드 운 오채택 → 이중 시드 재검증 및 47개 손잡이 2레인 무인 탐색기 317회 판정, 손절 학습 역효과 → 선택·채점 전용 오버레이 분리 및 일일 1% 손실 예산·-3%·원금 -20% 3중 안전망, 저사양 Windows 예산 및 학습 레인 보호 → CPU PyTorch·단일 포트 서빙·메인/검증 클론 분리)·심화 섹션 3절·사용 흐름 5단계·AI 활용 4항목·스크린샷 10장 캡션 수록.
+  - `src/data/aiWorkflow.ts` & `src/app/(main)/ai-workflow/page.tsx` & `src/data/techStack.ts`: 하네스 적용 프로젝트 19개·ADR 99건(18개 프로젝트) 동기화, `aiMatrix`에 `sh-auto-trader` 열 추가, `aiAsProduct`에 오프라인 `claude -p` 학습 코치 역할 분리 추가, `techStack.ts`에 `PyTorch · Stable-Baselines3 (강화학습)` 추가.
+- **검증 및 배포**: `npm run build` 정적 내보내기 통과 + 로컬 서빙 헤드리스 Chromium 라이트/다크·데스크톱(1440px)/모바일(390px) 검증(가로 오버플로 0, 깨진 이미지 0, 4xx 0) 후 커밋 및 `main` 푸시(사용자 명시 요청).
+
 ## 2026-11-26 — sh-messenger(v0.4.2) · 무림 방치록(v0.5.6) 내용 업데이트 및 최신 스크린샷 재촬영 반영
 
 **발단**: 사용자 — "내가 sh-messenger 변경 사항이 좀 많아. 그와 관련되어서 개인 포트폴리오에 내용도 업데이트 해야할 거 같거든. 너가 업데이트좀 해줄래? 그리고 무림방치록도 업데이트한 게 많아서 그것도 해줘야 해. 스크린샷들을 다시 찍어 업데이트 하고 내용도 업데이트 해야할 거야. 무림 방치록 같은 경우엔 기존 요괴사냥꾼 키우기 내용이 빠져있긴 했는데, 그게 서비스 종료되어서 개인적으로 즐기고 싶어서 리버스 엔지니어링, 역컴파일 해서 개인 취미로 한다는 정도만 추가해줘도 될 거 같아", "그리고 커밋이랑 푸시까지도 바로 해서 사이트 갱신까지 진행해줘"
