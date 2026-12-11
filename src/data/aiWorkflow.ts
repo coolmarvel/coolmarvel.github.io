@@ -115,7 +115,7 @@ export const aiMatrix = {
         "Electron · React · Rust (napi · WASM)",
         "DTCG · Style Dictionary 5 · 정적 HTML",
         "C# · .NET 8 · Unity · ASP.NET Core · Postgres · SignalR",
-        "Python · FastAPI · PyTorch(CPU) · SB3 · Parquet · React",
+        "Python · FastAPI · PyTorch(CPU) · SB3 · SQLite(WAL) · Parquet · React · Docker/Nginx",
       ],
     },
     {
@@ -176,7 +176,7 @@ export const aiMatrix = {
     },
     {
       label: "디자인 계약",
-      values: ["TailAdmin 이식", "없음", "없음", "클래식 UI 토큰(웹 버전과 공유) + 스킨 13종", "DESIGN.md (클래식 UI, 데스크톱 앱들과 같은 토큰)", "클래식 UI 토큰 SSOT + 스킨 13종", "없음", "없음", "없음", "DESIGN.md (Upbit + 업무 도구 실측 색, WPF·Avalonia 토큰 쌍둥이)", "DESIGN.md (Upbit + 상용 웹에디터 픽셀 실측 토큰, 자체 SVG 아이콘 64종)", "DESIGN.md (Core v2 그래프 투영, 카카오톡 PC 창 구조)", "DESIGN.md (Compositor 화면 구조 + 클래식 크롬, 스킨 13종)", "DESIGN.md (클래식 돋움 12px·베벨·메뉴바·탭)", "DESIGN.md (클래식 리본·도킹, oh-my-design 미사용)", "DESIGN.md (sh-design-system 다크 테마 설치 + 편집기 부품)", "그 자체가 레퍼런스: DESIGN.md 16절 + 13개 플랫폼 토큰 + 테마 16종", "2D 도트 무협 HUD + 운영 관리 콘솔(/admin) 반응형 스타일", "DESIGN.md (sh-design-system 토큰 + Toss 숫자 위계, hex 정적 검사)"],
+      values: ["TailAdmin 이식", "없음", "없음", "클래식 UI 토큰(웹 버전과 공유) + 스킨 13종", "DESIGN.md (클래식 UI, 데스크톱 앱들과 같은 토큰)", "클래식 UI 토큰 SSOT + 스킨 13종", "없음", "없음", "없음", "DESIGN.md (Upbit + 업무 도구 실측 색, WPF·Avalonia 토큰 쌍둥이)", "DESIGN.md (Upbit + 상용 웹에디터 픽셀 실측 토큰, 자체 SVG 아이콘 64종)", "DESIGN.md (Core v2 그래프 투영, 카카오톡 PC 창 구조)", "DESIGN.md (Compositor 화면 구조 + 클래식 크롬, 스킨 13종)", "DESIGN.md (클래식 돋움 12px·베벨·메뉴바·탭)", "DESIGN.md (클래식 리본·도킹, oh-my-design 미사용)", "DESIGN.md (sh-design-system 다크 테마 설치 + 편집기 부품)", "그 자체가 레퍼런스: DESIGN.md 16절 + 13개 플랫폼 토큰 + 테마 16종", "2D 도트 무협 HUD + 운영 관리 콘솔(/admin) 반응형 스타일", "DESIGN.md (sh-design-system 토큰 + Toss 숫자 위계 + 색각 이상 검증 SVG 5종, 미정의 토큰·hex 정적 차단)"],
     },
     {
       label: "ADR",
@@ -203,7 +203,7 @@ export const aiMatrix = {
         "단위 784 + 엔진 기능 214 + 웹 E2E 163(1440·390) + 데스크톱 E2E 8 + 이식 엔진 CI 1981",
         "검증 스크립트(생성물 신선도·문서 동기화·CSS 변수·전 테마 대비) + Playwright 1440·390",
         "xUnit 1,745 (Rules 1,228 · Server 440 · Net 43 · Updater 22 · ACTk 12) + Roslyn int_cast_audit + 수용 시험 83건(1,870 검문) + Unity -batchmode 컨텐츠 전수 스윕 113종",
-        "unittest 128건 (도메인 수용 사례 56건 · 훅 회귀) + verify.py + 전진 분석 317회 판정 + 별도 클론 교차 감사(agy)",
+        "unittest 213건 (도메인 수용 사례 71건 · 옵션 풀이 누락 · 훅 회귀) + verify.py + 6개 벤치 7,530회 학습 · 21건 정량 분석 + 24시간 모의투자 재시작 대조 + 읽기 전용 교차 감사(agy)",
       ],
     },
   ],
